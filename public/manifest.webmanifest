@@ -1,0 +1,18 @@
+{
+  "name": "Dinbhar — Your Day, Alive",
+  "short_name": "Dinbhar",
+  "description": "A personal day app where your day is a living animated world.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080716",
+  "theme_color": "#080716",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
